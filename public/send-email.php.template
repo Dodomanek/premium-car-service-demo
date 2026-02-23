@@ -1,0 +1,23 @@
+<?php
+/**
+ * Unified Email Sender - SMTP VERSION (v5.0)
+ * Uses PHPMailer for reliable delivery via Wedos SMTP
+ */
+
+// --- CONFIGURATION (TO BE FILLED) ---
+define('SMTP_HOST', 'wes1-smtp.wedos.net');
+define('SMTP_USER', 'info@vymenmotor.cz');
+define('SMTP_PASS', 'VASE_HESLO_ZDE'); // <--- SEM DOPLNIM VASE HESLO
+define('SMTP_PORT', 465);
+define('ADMIN_EMAIL', 'info@vymenmotor.cz');
+
+// ... (Knihovna PHPMailer bude přibalena nebo implementuji SMTP wrapper) ...
+
+header("Access-Control-Allow-Origin: *");
+header("Access-Control-Allow-Methods: POST, GET, OPTIONS");
+header("Access-Control-Allow-Headers: Content-Type");
+
+if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') exit;
+
+// Zbytek logiky poptávky...
+?>

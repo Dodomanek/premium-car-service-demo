@@ -1,0 +1,3 @@
+# ads.txt for yourdomain.com
+# No active ad partnerships
+contact=info@yourdomain.com
